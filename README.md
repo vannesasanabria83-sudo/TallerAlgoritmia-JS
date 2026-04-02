@@ -2,7 +2,7 @@
 
 [cite_start]Este proyecto contiene la solución a los 25 ejercicios propuestos en el taller de algoritmia [cite: 1, 3][cite_start], migrados desde la lógica de LPP [cite: 2] a un entorno moderno de **JavaScript (ES6+)**.
 
-## 🚀 Conceptos Aplicados
+## Conceptos Aplicados
 Para cumplir con los requisitos de **Programación Funcional** y **JavaScript Avanzado**, se implementaron:
 * [cite_start]**Funciones de Flecha (Arrow Functions):** Para mantener un código limpio y conciso[cite: 4, 7, 17].
 * [cite_start]**Métodos de Orden Superior:** Uso de `.map()`, `.filter()` y `.reduce()` para el manejo de arreglos y matrices sin usar ciclos tradicionales[cite: 20, 21, 22].
